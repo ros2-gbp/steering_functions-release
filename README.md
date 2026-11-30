@@ -1,3 +1,26 @@
+## steering_functions (rolling) - 0.3.0-3
+
+The packages in the `steering_functions` repository were released into the `rolling` distro by running `/usr/bin/bloom-release steering_functions --ros-distro rolling -e` on `Mon, 30 Nov 2026 10:33:52 -0000`
+
+The `steering_functions` package was released.
+
+Version of package(s) in repository `steering_functions`:
+
+- upstream repository: https://github.com/hbanzhaf/steering_functions.git
+- release repository: https://github.com/ros2-gbp/steering_functions-release.git
+- rosdistro version: `0.3.0-2`
+- old version: `0.3.0-2`
+- new version: `0.3.0-3`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## steering_functions (lyrical) - 0.3.0-4
 
 The packages in the `steering_functions` repository were released into the `lyrical` distro by running `/usr/bin/bloom-release steering_functions --ros-distro lyrical -e` on `Mon, 30 Nov 2026 10:32:39 -0000`
